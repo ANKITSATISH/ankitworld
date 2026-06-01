@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AnkitWorld Pro</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#0b1020;color:#fff}
+header{padding:60px 20px;text-align:center;background:linear-gradient(135deg,#111827,#1d4ed8)}
+nav{background:#111827;padding:12px;text-align:center;position:sticky;top:0}
+nav a{color:#fff;text-decoration:none;margin:0 12px}
+section{padding:40px 20px;max-width:1200px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#1f2937;padding:20px;border-radius:14px}
+.btn{background:#2563eb;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px}
+.box{height:180px;background:#374151;border-radius:12px;display:flex;align-items:center;justify-content:center}
+input,textarea{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:none}
+footer{text-align:center;padding:20px;background:#111827}
+.badge{background:#2563eb;padding:4px 10px;border-radius:999px}
+</style>
+</head>
+<body>
+<header>
+<h1>🌍 AnkitWorld PRO</h1>
+<p>Photos • Videos • Apps • Blog • Contact</p>
+<span class="badge">Dark Theme</span>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#videos">Videos</a>
+<a href="#apps">Apps</a>
+<a href="#blog">Blog</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<div class="card">
+<h2>About Ankit</h2>
+<p>Welcome to AnkitWorld. Share your photos, videos, apps and articles here.</p>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Photo Gallery</h2>
+<div class="gallery">
+<div class="box">Photo 1</div>
+<div class="box">Photo 2</div>
+<div class="box">Photo 3</div>
+<div class="box">Photo 4</div>
+</div>
+</section>
+
+<section id="videos">
+<h2>Videos</h2>
+<div class="card">Paste YouTube embed code or upload video files here.</div>
+</section>
+
+<section id="apps">
+<h2>Apps Download</h2>
+<div class="cards">
+<div class="card"><h3>App 1</h3><p>Description</p><a class="btn" href="#">Download</a></div>
+<div class="card"><h3>App 2</h3><p>Description</p><a class="btn" href="#">Download</a></div>
+</div>
+</section>
+
+<section id="blog">
+<h2>Latest Posts</h2>
+<div class="card">
+<h3>My First Post</h3>
+<p>Write your blog posts here.</p>
+</div>
+</section>
+
+<section>
+<h2>Admin Dashboard (Design Demo)</h2>
+<div class="cards">
+<div class="card">Upload Photos</div>
+<div class="card">Upload Videos</div>
+<div class="card">Manage Apps</div>
+<div class="card">Create Blog Post</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<div class="card">
+<input placeholder="Your Name">
+<input placeholder="Email">
+<textarea rows="5" placeholder="Message"></textarea>
+<a class="btn" href="#">Send</a>
+</div>
+</section>
+
+<footer>© 2026 AnkitWorld Pro</footer>
+</body>
+</html>
